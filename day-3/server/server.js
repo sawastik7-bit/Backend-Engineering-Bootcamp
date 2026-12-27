@@ -9,6 +9,8 @@ const server = http.createServer(async (req, res) => {
     }
 
     res.write(body);
+
+    
     res.end("req received");
   }
 });
